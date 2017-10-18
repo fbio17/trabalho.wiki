@@ -1,11 +1,11 @@
-![](https://i.imgur.com/Tm9ZYIs.png)
+1. ![](https://i.imgur.com/Tm9ZYIs.png)
 
-![](https://i.imgur.com/1dOWaVa.png)
+2. ![](https://i.imgur.com/1dOWaVa.png)
 
-![](https://i.imgur.com/sZReHO4.png)
+3. ![](https://i.imgur.com/sZReHO4.png)
 
-![](https://i.imgur.com/gp5ikrR.png)
+4. ![](https://i.imgur.com/gp5ikrR.png)
 
-![](https://i.imgur.com/g1Osn1h.png)
+5. ![](https://i.imgur.com/g1Osn1h.png)
 
-![](https://i.imgur.com/PC8GmOV.png)
+6. ![](https://i.imgur.com/PC8GmOV.png)
