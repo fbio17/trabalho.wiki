@@ -14,7 +14,7 @@ P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.c
 
 P3. O administrador solicita adicionar um gato ao catálogo.
 
-P4. O sistema apresenta o formulário de adição. (RNG002)
+P4. O sistema apresenta o formulário de adição. ([RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng002))
 
 P5. O administrador preenche o formulário.
 
@@ -30,7 +30,7 @@ P8. O caso de uso encerra.
 
 A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
 
-A1.2. O sistema apresentará uma mensagem. (MSG001)
+A1.2. O sistema apresentará uma mensagem. ([MSG001](https://github.com/fbio17/trabalho/wiki/mensagens#msg001))
 
 A1.3. O sistema apresenta as fotos dos gatos no catálogo.
 
@@ -42,7 +42,7 @@ A1.5 O caso de uso encerra.
 
 A2.1. Em P2, o sistema verifica que o administrador quer editar as informações de um gato.
 
-A2.2. O sistema apresentará uma mensagem. (MSG002)
+A2.2. O sistema apresentará uma mensagem. ([MSG002](https://github.com/fbio17/trabalho/wiki/mensagens#msg002))
 
 A2.3. O sistema apresenta o catálogo com os gatos.
 
@@ -60,7 +60,7 @@ A3.2. O sistema apresentará um formulário de busca.
 
 A3.3. O administrador preenche o formulário.
 
-A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)(A1,A2)
+A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)([A1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a1-caso-o-administrador-decida-excluir-um-gato), [A2](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a2-caso-o-administrador-decida-editar-as-informa%C3%A7%C3%B5es-dos-gatos))
 
 A3.5. O caso de uso encerra.
 
@@ -70,7 +70,7 @@ A3.5. O caso de uso encerra.
 
 E1.1. Em P6 o sistema verificou que o administrador adicionou informações inválidas no formulário de adição de gatos.
 
-E1.2. O sistema envia uma mensagem ao administrador. (MSG003)
+E1.2. O sistema envia uma mensagem ao administrador. ([MSG003](https://github.com/fbio17/trabalho/wiki/mensagens#msg003))
 
 E1.3. O caso de uso encerra.
 
@@ -78,6 +78,6 @@ E1.3. O caso de uso encerra.
 
 E2.1. Em P6 o sistema verificou que o administrador adicionou informações que já foram adicionadas.
 
-E2.2. O sistema envia uma mensagem ao administrador. (MSG004)
+E2.2. O sistema envia uma mensagem ao administrador. ([MSG004](https://github.com/fbio17/trabalho/wiki/mensagens#msg004))
 
 E2.3. O caso de uso encerra.
