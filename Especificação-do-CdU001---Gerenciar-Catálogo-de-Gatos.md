@@ -10,15 +10,15 @@ Fluxo Principal de Eventos:
 
 P1. O administrador solicita acesso ao catálogo de gatos. 
 
-P2. O sistema apresenta o catálogo ao administrador. (RNG001)
+P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio))
 
 P3. O administrador vai adicionar um gato ao catálogo. 
 
-P4. O sistema apresenta o formulário de adição. ([RNG002](https://camo.githubusercontent.com/6106f87943c3882eba78ea681859c62505a8d889/68747470733a2f2f692e696d6775722e636f6d2f546d395a5949732e706e67))
+P4. O sistema apresenta o formulário de adição. ([RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio))
 
 P5. O administrador preenche o formulário. 
 
-P6. O sistema avalia o formulário. (RNG003, RNG004)(E1) 
+P6. O sistema avalia o formulário. ([RNG003](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio), [RNG004](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio))(E1) 
 
 P7. O sistema aprova o cadastro.
 
