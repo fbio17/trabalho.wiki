@@ -1,6 +1,6 @@
 Descrição dos requisitos funcionais (UCPS)
 
-# Usabilidade - O sistema deverá funcionar em ambiente web. Deverá possui um design responsivo. A interface do sistema deverá se comportar adequadamente em Browser, Smartphone ou Tablet.
+Usabilidade - O sistema deverá funcionar em ambiente web. Deverá possui um design responsivo. A interface do sistema deverá se comportar adequadamente em Browser, Smartphone ou Tablet.
 
 Confiabilidade – Os dados dos animais serão criptografados, evitando que qualquer um tenha acesso. O sistema deve estar disponível 24 horas por dia.
 
