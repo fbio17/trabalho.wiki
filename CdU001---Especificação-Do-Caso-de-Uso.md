@@ -1,8 +1,8 @@
-**Resumo:** Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
+**Resumo**: Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
 
-**Tipo:** Concreto
+**Tipo**: Concreto
 
-Atores:
+**Atores**:
 
 * Primário: Administrador
 
