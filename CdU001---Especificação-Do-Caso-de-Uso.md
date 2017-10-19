@@ -4,7 +4,7 @@
 
 Atores:
 
-·Primário: Administrador
+* Primário: Administrador
 
 ## Fluxo Principal de Eventos:
 
