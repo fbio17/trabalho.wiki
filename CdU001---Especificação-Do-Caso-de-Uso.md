@@ -6,7 +6,7 @@ Atores:
 
 ·	Primário: Administrador
 
-Fluxo Principal de Eventos:
+**Fluxo Principal de Eventos:**
 
 P1. O administrador solicita acesso ao catálogo de gatos.
 
@@ -24,7 +24,7 @@ P7. O sistema salva os dados.
 
 P8. O caso de uso encerra.
 
-Fluxos Alternativos:
+**Fluxos Alternativos:**
 
 A1. Caso o administrador decida excluir um gato:
 
@@ -64,7 +64,7 @@ A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)(A1,A
 
 A3.5. O caso de uso encerra.
 
-Fluxos de Exceção:
+**Fluxos de Exceção:**
 
 E1. Caso o administrador adicione informações inválidas:
 
