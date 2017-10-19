@@ -1,5 +1,5 @@
 
-RNG001: O sistema deve apresentar a lista dos gatos a partir da data de inclusão no sistema, apresentando recém-adicionados primeiro. 
+<RNG001: O sistema deve apresentar a lista dos gatos a partir da data de inclusão no sistema, apresentando recém-adicionados primeiro.>
 
 RNG002: O formulário de adoção contém o nome do gato, raça, vacinas, idade, data de nascimento.
 
