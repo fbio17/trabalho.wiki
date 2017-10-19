@@ -4,5 +4,5 @@ Mensagem a ser apresentada ao administrador que vai excluir um gato do catálogo
 Mensagem a ser apresentada ao administrador que deseja editar as informações dos gatos. (”Escolha o felino que você deseja editar: ”).
 ### MSG003:
 Mensagem a ser apresentada ao administrador que adicionou informações inválidas. (“Sua solicitação foi negada. Foram encontradas irregularidades no preenchimento do formulário”).
-### MGS004:
+### MSG004:
 Mensagem a ser apresentada ao administrador que está adicionando informações já adicionadas. (Solicitação negada. Informações já adicionadas).
