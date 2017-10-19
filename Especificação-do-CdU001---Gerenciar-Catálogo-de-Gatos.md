@@ -1,11 +1,3 @@
-# Documentação do Sistema
-- [Protótipos de Tela](https://github.com/fbio17/trabalho/wiki/prototipo)
-- [Regras de negócio](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio)
-- [Mensagens do sistema](https://github.com/fbio17/trabalho/wiki/Mensagens-do-sistem)
-- [Descrição dos requisitos não funcionais](https://github.com/fbio17/trabalho/wiki/Descri%C3%A7%C3%A3o-dos-requisitos-n%C3%A3o-funcionais) 
-- [Diagrama de atividade](https://github.com/fbio17/trabalho/wiki/Diagrama-de-atividades)
-
-
 Resumo: Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
 
 Tipo: Concreto 
@@ -22,7 +14,7 @@ P2. O sistema apresenta o catálogo ao administrador. (RNG001)
 
 P3. O administrador vai adicionar um gato ao catálogo. 
 
-P4. O sistema apresenta o formulário de adição. [RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio)
+P4. O sistema apresenta o formulário de adição. ([RNG002](https://camo.githubusercontent.com/6106f87943c3882eba78ea681859c62505a8d889/68747470733a2f2f692e696d6775722e636f6d2f546d395a5949732e706e67))
 
 P5. O administrador preenche o formulário. 
 
