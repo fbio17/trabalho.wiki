@@ -1,4 +1,3 @@
-Regras de negócio:
 
 RNG001: O sistema deve apresentar a lista dos gatos a partir da data de inclusão no sistema, apresentando recém-adicionados primeiro. 
 
