@@ -4,13 +4,13 @@ Tipo: Concreto
 
 Atores:
 
-·	Primário: Administrador
+·Primário: Administrador
 
 **Fluxo Principal de Eventos:**
 
 P1. O administrador solicita acesso ao catálogo de gatos.
 
-P2. O sistema apresenta o catálogo ao administrador. (RNG001,A3)
+P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001-o-sistema-deve-apresentar-a-lista-dos-gatos-a-partir-da-data-de-inclus%C3%A3o-no-sistema-apresentando-rec%C3%A9m-adicionados-primeiro)),A3)
 
 P3. O administrador solicita adicionar um gato ao catálogo.
 
