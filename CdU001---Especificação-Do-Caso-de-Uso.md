@@ -1,12 +1,12 @@
-Resumo: Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
+**Resumo:** Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
 
-Tipo: Concreto
+**Tipo:** Concreto
 
 Atores:
 
 ·Primário: Administrador
 
-**Fluxo Principal de Eventos:**
+## Fluxo Principal de Eventos:
 
 P1. O administrador solicita acesso ao catálogo de gatos.
 
@@ -24,9 +24,9 @@ P7. O sistema salva os dados.
 
 P8. O caso de uso encerra.
 
-**Fluxos Alternativos:**
+## Fluxos Alternativos:
 
-A1. Caso o administrador decida excluir um gato:
+### A1. Caso o administrador decida excluir um gato:
 
 A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
 
@@ -38,7 +38,7 @@ A1.4. O administrador escolhe o gato e o exclui.
 
 A1.5 O caso de uso encerra.
 
-A2. Caso o administrador decida editar as informações dos gatos:
+### A2. Caso o administrador decida editar as informações dos gatos:
 
 A2.1. Em P2, o sistema verifica que o administrador quer editar as informações de um gato.
 
@@ -52,7 +52,7 @@ A2.5. O sistema apresenta uma mensagem.
 
 A2.6. O caso de uso encerra.
 
-A3. Caso o administrador decida buscar o gato:
+### A3. Caso o administrador decida buscar o gato:
 
 A3.1. Em P2, o sistema verifica que o administrador deseja buscar gatos.
 
@@ -64,9 +64,9 @@ A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)(A1,A
 
 A3.5. O caso de uso encerra.
 
-**Fluxos de Exceção:**
+## Fluxos de Exceção:
 
-E1. Caso o administrador adicione informações inválidas:
+### E1. Caso o administrador adicione informações inválidas:
 
 E1.1. Em P6 o sistema verificou que o administrador adicionou informações inválidas no formulário de adição de gatos.
 
@@ -74,7 +74,7 @@ E1.2. O sistema envia uma mensagem ao administrador. (MSG003)
 
 E1.3. O caso de uso encerra.
 
-E2. Caso o administrador adicione informações que já foram adicionadas:
+### E2. Caso o administrador adicione informações que já foram adicionadas:
 
 E2.1. Em P6 o sistema verificou que o administrador adicionou informações que já foram adicionadas.
 
