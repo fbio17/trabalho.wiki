@@ -8,15 +8,15 @@
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador solicita acesso ao catálogo de gatos.
+P1. O administrador solicita acesso ao catálogo de gatos.([IV001](https://github.com/fbio17/trabalho/wiki/Prototipos#iv001))
 
-P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001), [A3](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a3-caso-o-administrador-decida-buscar-o-gato))
+P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001), [A3](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a3-caso-o-administrador-decida-buscar-o-gato), [IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
 
-P3. O administrador solicita adicionar um gato ao catálogo.
+P3. O administrador solicita adicionar um gato ao catálogo.([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
 
-P4. O sistema apresenta o formulário de adição. ([RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng002))
+P4. O sistema apresenta o formulário de adição. ([RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng002), [IV003](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
-P5. O administrador preenche o formulário.
+P5. O administrador preenche o formulário.([IV003](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
 P6. O sistema valida o formulário. ([RNG003](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng003), [RNG004](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng004), [E1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#e1-caso-o-administrador-adicione-informa%C3%A7%C3%B5es-inv%C3%A1lidas))
 
