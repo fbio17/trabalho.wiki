@@ -2,7 +2,7 @@
 ![](https://i.imgur.com/Tm9ZYIs.png)
 
 ### IV002
-![](https://i.imgur.com/1dOWaVa.p1.png)
+![](https://i.imgur.com/1dOWaVa.png)
 
 ### IV003
 ![](https://i.imgur.com/sZReHO4.png)
