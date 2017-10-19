@@ -10,7 +10,7 @@
 
 P1. O administrador solicita acesso ao catálogo de gatos.
 
-P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001),[A3](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a3-caso-o-administrador-decida-buscar-o-gato))
+P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001), [A3](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a3-caso-o-administrador-decida-buscar-o-gato))
 
 P3. O administrador solicita adicionar um gato ao catálogo.
 
