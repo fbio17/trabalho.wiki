@@ -18,7 +18,7 @@ P4. O sistema apresenta o formulário de adição. (RNG002)
 
 P5. O administrador preenche o formulário.
 
-P6. O sistema valida o formulário. (RNG003, RNG004)(E1)
+P6. O sistema valida o formulário. ([RNG003](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng003), [RNG004](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng004), [E1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#e1-caso-o-administrador-adicione-informa%C3%A7%C3%B5es-inv%C3%A1lidas))
 
 P7. O sistema salva os dados.
 
