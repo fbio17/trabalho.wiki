@@ -8,17 +8,17 @@
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador solicita acesso ao catálogo de gatos.([IV001](https://github.com/fbio17/trabalho/wiki/Prototipos#iv001))
+P1. O administrador solicita acesso ao catálogo de gatos. ([IV001](https://github.com/fbio17/trabalho/wiki/Prototipos#iv001))
 
 P2. O sistema apresenta o catálogo ao administrador. ([RNG001](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng001), [A3](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a3-caso-o-administrador-decida-buscar-o-gato), [IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
 
-P3. O administrador solicita adicionar um gato ao catálogo.([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
+P3. O administrador solicita adicionar um gato ao catálogo. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
 
 P4. O sistema apresenta o formulário de adição. ([RNG002](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng002), [IV003](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
-P5. O administrador preenche o formulário.([IV003](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
+P5. O administrador preenche o formulário. ([IV003](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
-P6. O sistema valida o formulário. ([RNG003](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng003), [RNG004](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng004), [E1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#e1-caso-o-administrador-adicione-informa%C3%A7%C3%B5es-inv%C3%A1lidas))
+P6. O sistema valida o formulário. ([RNG003](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng003), [RNG004](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng004), [E1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#e1-caso-o-administrador-adicione-informa%C3%A7%C3%B5es-inv%C3%A1lidas), [IV004](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
 P7. O sistema salva os dados.
 
@@ -32,9 +32,9 @@ A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do cat�
 
 A1.2. O sistema apresentará uma mensagem. ([MSG001](https://github.com/fbio17/trabalho/wiki/mensagens#msg001))
 
-A1.3. O sistema apresenta as fotos dos gatos no catálogo.
+A1.3. O sistema apresenta as fotos dos gatos no catálogo. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
-A1.4. O administrador escolhe o gato e o exclui.
+A1.4. O administrador escolhe o gato e o exclui. ([IV005](https://github.com/fbio17/trabalho/wiki/Prototipos#iv005))
 
 A1.5 O caso de uso encerra.
 
@@ -44,11 +44,11 @@ A2.1. Em P2, o sistema verifica que o administrador quer editar as informações
 
 A2.2. O sistema apresentará uma mensagem. ([MSG002](https://github.com/fbio17/trabalho/wiki/mensagens#msg002))
 
-A2.3. O sistema apresenta o catálogo com os gatos.
+A2.3. O sistema apresenta o catálogo com os gatos. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
 
 A2.4. O administrador escolhe um gato e edita suas informações.
 
-A2.5. O sistema apresenta uma mensagem.
+A2.5. O sistema apresenta uma mensagem. ([IV006](https://github.com/fbio17/trabalho/wiki/Prototipos#iv006))
 
 A2.6. O caso de uso encerra.
 
