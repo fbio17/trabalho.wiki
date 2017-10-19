@@ -60,7 +60,7 @@ A3.2. O sistema apresentará um formulário de busca.
 
 A3.3. O administrador preenche o formulário.
 
-A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)([A1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a1-caso-o-administrador-decida-excluir-um-gato), [A2](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a2-caso-o-administrador-decida-editar-as-informa%C3%A7%C3%B5es-dos-gatos))
+A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar). ([A1](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a1-caso-o-administrador-decida-excluir-um-gato), [A2](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso#a2-caso-o-administrador-decida-editar-as-informa%C3%A7%C3%B5es-dos-gatos))
 
 A3.5. O caso de uso encerra.
 
