@@ -5,7 +5,7 @@
 - [Mensagens do Sistema](https://github.com/fbio17/trabalho/wiki/mensagens)
 - [Descrição dos Requisitos Não Funcionais](https://github.com/fbio17/trabalho/wiki/Requisitos-n%C3%A3o-funcionais)
 - [Diagrama de atividade](https://github.com/fbio17/trabalho/wiki/Diagrama-de-atividades)
-- [Diagrama de Caso De Uso](https://github.com/fbio17/trabalho/wiki/Diagrama-de-Caso-De-Uso)
+- [Diagrama de Caso de Uso](https://github.com/fbio17/trabalho/wiki/Diagrama-de-Caso-De-Uso)
 
 ### Especificação do CdU001- "Gerenciar catálogo de gatos"
 
