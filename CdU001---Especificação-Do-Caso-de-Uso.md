@@ -1,19 +1,33 @@
 Resumo: Essa especificação trata do caso de uso “Gerenciar catálogo dos gatos”, onde o administrador pode adicionar, excluir ou editar as informações dos gatos presentes no catálogo.
-Tipo: Concreto 
+
+Tipo: Concreto
+
 Atores:
+
 ·	Primário: Administrador
+
 Fluxo Principal de Eventos:
-P1. O administrador solicita acesso ao catálogo de gatos. 
+
+P1. O administrador solicita acesso ao catálogo de gatos.
+
 P2. O sistema apresenta o catálogo ao administrador. (RNG001,A3)
-P3. O administrador solicita adicionar um gato ao catálogo. 
+
+P3. O administrador solicita adicionar um gato ao catálogo.
+
 P4. O sistema apresenta o formulário de adição. (RNG002)
-P5. O administrador preenche o formulário. 
-P6. O sistema valida o formulário. (RNG003, RNG004)(E1) 
+
+P5. O administrador preenche o formulário.
+
+P6. O sistema valida o formulário. (RNG003, RNG004)(E1)
+
 P7. O sistema salva os dados.
+
 P8. O caso de uso encerra.
 
 Fluxos Alternativos:
+
 A1. Caso o administrador decida excluir um gato:
+
 A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
 A1.2. O sistema apresentará uma mensagem. (MSG001)
 A1.3. O sistema apresenta as fotos dos gatos no catálogo. 
