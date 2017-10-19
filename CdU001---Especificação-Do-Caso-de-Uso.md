@@ -29,38 +29,55 @@ Fluxos Alternativos:
 A1. Caso o administrador decida excluir um gato:
 
 A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
+
 A1.2. O sistema apresentará uma mensagem. (MSG001)
-A1.3. O sistema apresenta as fotos dos gatos no catálogo. 
+
+A1.3. O sistema apresenta as fotos dos gatos no catálogo.
+
 A1.4. O administrador escolhe o gato e o exclui.
+
 A1.5 O caso de uso encerra.
 
-
 A2. Caso o administrador decida editar as informações dos gatos:
+
 A2.1. Em P2, o sistema verifica que o administrador quer editar as informações de um gato.
+
 A2.2. O sistema apresentará uma mensagem. (MSG002)
+
 A2.3. O sistema apresenta o catálogo com os gatos.
+
 A2.4. O administrador escolhe um gato e edita suas informações.
-A2.5. O sistema apresenta uma mensagem. 
+
+A2.5. O sistema apresenta uma mensagem.
+
 A2.6. O caso de uso encerra.
 
 A3. Caso o administrador decida buscar o gato:
+
 A3.1. Em P2, o sistema verifica que o administrador deseja buscar gatos.
+
 A3.2. O sistema apresentará um formulário de busca.
+
 A3.3. O administrador preenche o formulário.
+
 A3.4. O sistema apresenta as opções de busca (adicionar, excluir, editar)(A1,A2)
+
 A3.5. O caso de uso encerra.
 
 Fluxos de Exceção:
+
 E1. Caso o administrador adicione informações inválidas:
+
 E1.1. Em P6 o sistema verificou que o administrador adicionou informações inválidas no formulário de adição de gatos.
+
 E1.2. O sistema envia uma mensagem ao administrador. (MSG003)
+
 E1.3. O caso de uso encerra.
 
 E2. Caso o administrador adicione informações que já foram adicionadas:
+
 E2.1. Em P6 o sistema verificou que o administrador adicionou informações que já foram adicionadas.
+
 E2.2. O sistema envia uma mensagem ao administrador. (MSG004)
+
 E2.3. O caso de uso encerra.
-
-
-
-
