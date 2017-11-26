@@ -9,4 +9,4 @@
 
 ### Especificação do CdU001- "Gerenciar catálogo de gatos"
 
-- [Especificação do Caso de Uso](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso)
+- [Especificação do Caso de Uso - "Gerenciar catálogo de gatos"](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso)
