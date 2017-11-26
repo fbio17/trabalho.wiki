@@ -4,7 +4,7 @@
 
 **Atores**:
 
-* Primário: Administrador
+* Primário: Usuário
 
 ## Fluxo Principal de Eventos:
 
@@ -28,15 +28,15 @@ P8. O caso de uso encerra.
 
 ### A1. Caso o administrador decida excluir um gato:
 
-A1.1 Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
+A1.1. Em P2 o sistema verifica que o administrador decide excluir um gato do catálogo.
 
 A1.2. O sistema apresentará uma mensagem. ([MSG001](https://github.com/fbio17/trabalho/wiki/mensagens#msg001))
 
-A1.3. O sistema apresenta as fotos dos gatos no catálogo. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
+A1.3. O sistema apresenta o formulário de exclusão. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
 
-A1.4. O administrador escolhe o gato e o exclui. ([IV005](https://github.com/fbio17/trabalho/wiki/Prototipos#iv005))
-
-A1.5 O caso de uso encerra.
+A1.4. O administrador preenche o formulário. ([IV005](https://github.com/fbio17/trabalho/wiki/Prototipos#iv005))
+A1.5. O sistema valida as informações.
+A1.6. O caso de uso encerra.
 
 ### A2. Caso o administrador decida editar as informações dos gatos:
 
