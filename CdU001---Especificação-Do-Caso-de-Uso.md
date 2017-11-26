@@ -72,7 +72,7 @@ A3.5. O caso de uso encerra.
 
 ### E1. Caso o administrador adicione informações inválidas:
 
-E1.1. Em P6 o sistema verificou que o administrador adicionou informações inválidas no formulário de adição de gatos.
+E1.1. Em P6 o sistema verificou que o administrador adicionou informações inválidas no formulário de adição de gatos.([RNG006](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng006))
 
 E1.2. O sistema envia uma mensagem ao administrador. ([MSG003](https://github.com/fbio17/trabalho/wiki/mensagens#msg003))
 
