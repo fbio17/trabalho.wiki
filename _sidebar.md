@@ -7,6 +7,6 @@
 - [Diagrama de atividade](https://github.com/fbio17/trabalho/wiki/Diagrama-de-atividades)
 - [Diagrama de Caso de Uso](https://github.com/fbio17/trabalho/wiki/Diagrama-de-Caso-De-Uso)
 
-### Especificação do CdU001- "Gerenciar catálogo de gatos"
+### Especificação do CdU001 - "Gerenciar catálogo de gatos"
 
-- [Especificação do Caso de Uso - "Gerenciar catálogo de gatos"](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso)
+- [Especificação do CdU001 -  "Gerenciar catálogo de gatos"](https://github.com/fbio17/trabalho/wiki/CdU001---Especifica%C3%A7%C3%A3o-Do-Caso-de-Uso)
