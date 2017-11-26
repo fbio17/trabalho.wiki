@@ -32,10 +32,12 @@ A1.1. Em P2 o sistema verifica que o administrador decide excluir um gato do cat
 
 A1.2. O sistema apresentará uma mensagem. ([MSG001](https://github.com/fbio17/trabalho/wiki/mensagens#msg001))
 
-A1.3. O sistema apresenta o formulário de exclusão. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv003))
+A1.3. O sistema apresenta o formulário de exclusão. ([IV005](https://github.com/fbio17/trabalho/wiki/Prototipos#iv005))
 
 A1.4. O administrador preenche o formulário. ([IV005](https://github.com/fbio17/trabalho/wiki/Prototipos#iv005))
+
 A1.5. O sistema valida as informações.
+
 A1.6. O caso de uso encerra.
 
 ### A2. Caso o administrador decida editar as informações dos gatos:
@@ -44,9 +46,11 @@ A2.1. Em P2, o sistema verifica que o administrador quer editar as informações
 
 A2.2. O sistema apresentará uma mensagem. ([MSG002](https://github.com/fbio17/trabalho/wiki/mensagens#msg002))
 
-A2.3. O sistema apresenta o catálogo com os gatos. ([IV002](https://github.com/fbio17/trabalho/wiki/Prototipos#iv002))
+A2.3. O sistema apresenta o formulário de edição. ([IV006](https://github.com/fbio17/trabalho/wiki/Prototipos#iv006))
 
-A2.4. O administrador escolhe um gato e edita suas informações.
+A2.4. O administrador preenche o formulário.
+
+A2.5. O sistema valida as informações.
 
 A2.5. O sistema apresenta uma mensagem. ([IV006](https://github.com/fbio17/trabalho/wiki/Prototipos#iv006))
 
