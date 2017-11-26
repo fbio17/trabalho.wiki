@@ -46,7 +46,7 @@ A2.1. Em P2, o sistema verifica que o administrador quer editar as informações
 
 A2.2. O sistema apresentará uma mensagem. ([MSG002](https://github.com/fbio17/trabalho/wiki/mensagens#msg002))
 
-A2.3. O sistema apresenta o formulário de edição. ([IV006](https://github.com/fbio17/trabalho/wiki/Prototipos#iv006))
+A2.3. O sistema apresenta o formulário de edição. ([IV006](https://github.com/fbio17/trabalho/wiki/Prototipos#iv006)),([RNG005](https://github.com/fbio17/trabalho/wiki/Regras-de-neg%C3%B3cio#rng005))
 
 A2.4. O administrador preenche o formulário.
 
